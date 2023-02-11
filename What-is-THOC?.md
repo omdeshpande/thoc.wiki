@@ -5,3 +5,6 @@ A blog application written in [Spring Boot](https://spring.io/). It is split int
 * Java 
 * Spring Boot
 * MySQL
+* Typescript
+* Lit
+* Redis
